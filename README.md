@@ -9,7 +9,7 @@ This collection holds Software Development Systems (SDS/SDSI) CrossCode C/C++ cr
 | CrossCode C launch | SingleStep Debug Suite | SingleStep 7.5 PowerPC |
 | --- | --- | --- |
 | <a href="brochures/magazines/1988-08-byte-p124.pdf"><img src="brochures/previews/crosscode-c-byte-august-1988-preview.jpg" width="205" alt="SDS CrossCode C launch advertisement showing the boxed compiler for Motorola 68000"></a> | <a href="brochures/magazines/1997-07-embedded-systems-programming-singlestep.jpg"><img src="brochures/previews/singlestep-july-1997-ad-preview.jpg" width="205" alt="Original SDS advertisement for the SingleStep Debug Suite"></a> | <a href="brochures/presentation/sds-japan-singlestep-7.5-powerpc-preview.pdf"><img src="brochures/previews/powerpc-presentation-cover.gif" width="240" alt="SDS Japan cover slide for SingleStep for PowerPC Version 7.5 Preview"></a> |
-| SDS in *BYTE*, August 1988, p. 124 | SDS in *Embedded Systems Programming*, July 1997 | SDS Japan preview, archived August 1999 |
+| SDS in *BYTE*, August 1988, p. 124 | SDS in *Embedded Systems Programming*, July 1997 | SDS Japan cover, archived August 1999.<br>[Open 29-slide PDF](brochures/presentation/sds-japan-singlestep-7.5-powerpc-preview.pdf) · [Download PDF](https://raw.githubusercontent.com/aipolukhin/sds-crosscode-singlestep/main/brochures/presentation/sds-japan-singlestep-7.5-powerpc-preview.pdf) |
 
 ## Software in the collection
 
