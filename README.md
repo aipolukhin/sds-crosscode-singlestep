@@ -1,6 +1,6 @@
 # SDS CrossCode and Wind River SingleStep for Motorola 68K, CPU32, and PowerPC
 
-This collection holds Software Development Systems (SDS/SDSI) CrossCode C/C++ cross-compilers and SingleStep debuggers for Motorola 68000 (68K or m68k), CPU32, and PowerPC. The releases are CrossCode 5.4, the 6.52 Starter Kit, CrossCode and SingleStep 7.4, and SingleStep 7.5 for PowerPC. The collection also includes the EST visionCLICK 7.2A demo with CONVERT 7.2C and two PowerPC hardware interface add-ons.
+This collection holds Software Development Systems (SDS/SDSI) CrossCode C/C++ cross-compilers and SingleStep debuggers for Motorola 68000 (68K or m68k), CPU32, and PowerPC. The releases are CrossCode 5.4, the 6.52 Starter Kit, CrossCode and SingleStep 7.2 and 7.4, and SingleStep 7.5 for PowerPC. The collection also includes the EST visionCLICK 7.2A demo with CONVERT 7.2C and two PowerPC hardware interface add-ons.
 
 > **To request a kit**, use the contact details at the top of my GitHub profile.
 
@@ -19,6 +19,7 @@ This collection holds Software Development Systems (SDS/SDSI) CrossCode C/C++ cr
 | --- | --- | --- | --- | --- |
 | **CrossCode 5.4** · 1993 | DOS on x86 | Motorola 68K, including CPU32 | C compiler, assembler, linker, libraries, library sources, and examples | All three parts of the DOS distribution |
 | **CrossCode++ / SingleStep++ 6.52 Starter Kit** · 1995 | DOS on x86 for the command-line tools. Windows 3.1x and Windows 95 for the installer and simulator | Motorola 68K, including CPU32 | Evaluation C/C++ toolchain, assembler, linker, instruction-set simulator, libraries, and examples | Complete three-disk Starter Kit |
+| **CrossCode / SingleStep 7.2** · 1997 | Windows on x86 | CrossCode for Motorola 68K, including CPU32. Separate SingleStep packages cover 68K, ColdFire, PowerPC, and M·CORE | C/C++ toolchain, assembler, linker, libraries, library sources, instruction-set simulators, and hardware and monitor-based debugging packages | Installation CD-ROM dated November 11, 1997, volume `SDS_971111S` |
 | **CrossCode / SingleStep 7.4** · 1998–1999 | Windows on x86 and Solaris on SPARC. The OEM disc also contains a CrossCode package for HP-UX | CrossCode for Motorola 68K, including CPU32 and CPU32+, and selected ColdFire models. Separate SingleStep packages cover 68K, ColdFire, PowerPC, and M·CORE | OEM C/C++ toolchain, assembler, linker, libraries, and debugger packages | OEM installation disc and companion documentation disc |
 | **SingleStep 7.5** · 1999 | Windows on x86 and Solaris on SPARC | PowerPC 4xx, 5xx, 6xx, 7xx, and 8xx, depending on the package | Simulator, hardware and monitor-based debugging, flash utilities, RTOS integrations, and evaluation kits | PowerPC installation disc |
 
@@ -42,6 +43,8 @@ Embedded Support Tools (EST) documented PowerPC MPC5xx, MPC8xx, MPC6xx, MPC7xx, 
 ## CrossCode 68K compiler and SingleStep BDM debugger
 
 CrossCode is a C/C++ cross-compiler toolchain for embedded Motorola 68K development. The 7.4 OEM CD-ROM includes **SingleStep On Chip (68K)** for Background Debug Mode (BDM) and **SingleStep Simulator (68K)** for instruction simulation. Motorola's DragonBall Super VZ development board manual identifies SingleStep 7.4 for the M68SZ328ADS. VectorCAST documentation shows the Diab/SingleStep 68K environment with the Motorola MC68332.
+
+The **CrossCode / SingleStep 7.2** CD-ROM includes the 68K compiler stage `ccm1q`, 68K BDM and monitor-based debugger packages, and instruction-set simulators for 68K, PowerPC, and M·CORE. Extraction verified the file lists and sizes in all 111 InstallShield packages. The CrossCode executables and the three simulators carry the 7.2 version marker.
 
 Historical Wind River documentation lists 68K, CPU32, and CPU32+ target support on Windows 95, 98, NT, and 2000, Solaris 2, and HP-UX. It describes the On-Chip Debugger, Target Monitors, and Agilent Emulation Probe for hardware debugging.
 
